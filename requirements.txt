@@ -1,0 +1,7 @@
+pandas
+fastapi
+pydantic
+openai
+pinecone
+python-dotenv
+

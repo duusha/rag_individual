@@ -7,7 +7,7 @@ refusing to answer when the corpus does not contain the information.
 
 ## Live URL
 
-`<your-vercel-url>` — exposes the API endpoints described below.
+`https://ragindividual.vercel.app` — exposes the API endpoints described below.
 
 ## How it works
 

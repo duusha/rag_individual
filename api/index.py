@@ -8,6 +8,8 @@ Exposes:
 Deployed on Vercel. Secrets come from environment variables:
     LLModAi_API, Pineconce_API
 """
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
